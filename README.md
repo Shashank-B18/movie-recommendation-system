@@ -9,9 +9,18 @@
 
 ---
 
+## 🚀 Live Demo
+
+* **Web App:** [Open NextWatch](https://movie-recommendation-systemx.streamlit.app)
+* **Backend API Docs:** [FastAPI Swagger UI](https://movie-recommendation-system-wjoc.onrender.com/docs)
+
+> *Note: Hosted on free tiers—if the app is idle, the first load can take 30–50 seconds while the backend wakes up.*
+
+---
+
 ## 📸 Preview
 
-![NextWatch Home UI](assets/preview.png)
+![NextWatch Home UI](assestimg/preview.png)
 
 ---
 
