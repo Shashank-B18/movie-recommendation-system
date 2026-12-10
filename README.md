@@ -20,7 +20,7 @@
 
 ## 📸 Preview
 
-![NextWatch Home UI](assestimg/preview.png)
+![NextWatch Home UI](assets/assestimg.png)
 
 ---
 
