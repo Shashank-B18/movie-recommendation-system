@@ -11,7 +11,7 @@
 
 ## 📸 Preview
 
-![NextWatch Home UI](assets/preview.jpg)
+![NextWatch Home UI](assets/preview.png)
 
 ---
 
